@@ -4,12 +4,12 @@ Free VST3 synths and effects for Windows (64-bit). **Listen and download: https:
 
 | Plugin | Type | Download |
 |---|---|---|
-| Nordlys FM 1.3 | Six-operator FM synth | [zip](downloads/Nordlys-FM-1.3.zip) |
-| Nordlys Klang 1.1 | Double reverb | [zip](downloads/Nordlys-Klang-1.1.zip) |
-| Northlight Strings | String ensemble | [zip](downloads/Northlight-Strings-1.0.zip) |
-| Nordlys 76 | 1970s string organ | [zip](downloads/Nordlys-76-1.0.zip) |
-| Nordlys Faser | Phaser | [zip](downloads/Nordlys-Faser-1.0.zip) |
-| Nordlys Ekko | Delay and looper | [zip](downloads/Nordlys-Ekko-1.0.zip) |
+| Nordlys FM 1.3 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.3.zip) |
+| Nordlys Klang 1.1 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.1.zip) |
+| Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |
+| Nordlys 76 | 1970s string organ | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-76-1.0.zip) |
+| Nordlys Faser | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.0.zip) |
+| Nordlys Ekko | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.0.zip) |
 
 ![Nordlys FM](img/nordlys-fm.png)
 

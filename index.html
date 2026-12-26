@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nordlys: free VST3 synths and effects</title>
+<meta name="description" content="Six free VST3 plugins for Windows: an FM synth, a double reverb, two string machines, a phaser and a delay.">
+<meta property="og:title" content="Nordlys: free VST3 synths and effects"><meta property="og:image" content="https://kwillu.github.io/img/nordlys-fm.png">
+<style>
+:root{color-scheme:dark;--bg:#10141b;--panel:#191f29;--line:#2c3543;--text:#e6e9ef;--dim:#a3adbd;--amber:#ffb048;--teal:#55cdba}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:1.0625rem/1.6 "Segoe UI",system-ui,sans-serif}
+main,header,footer{max-width:1120px;margin:auto;padding:0 24px}
+h1,h2,h3,.dl,nav{font-family:Bahnschrift,"DIN Alternate","Segoe UI",system-ui,sans-serif}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1;font-weight:400;margin:0 0 20px;text-wrap:balance}
+h2{font-size:2.1rem;font-weight:400;line-height:1.15;margin:0 0 12px}h3{font-size:1.35rem;font-weight:400;margin:0;line-height:1.3}
+p{margin:0 0 16px;max-width:62ch}a{color:var(--teal)}a:focus-visible,audio:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 28px;padding:24px 0}nav b{font-weight:400;margin-right:auto}nav a{color:var(--text);text-decoration:none}nav a:hover{color:var(--amber)}
+.intro{padding:64px 0 72px}.intro p{font-size:1.2rem;color:var(--dim)}
+.big{padding:0 0 88px}.big img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.info{display:grid;grid-template-columns:1.4fr 1fr;gap:24px 56px;margin-top:28px}.info p{color:var(--dim)}audio{width:100%;margin-bottom:16px}
+.dl{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:2px 16px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:12px 16px;color:var(--text);text-decoration:none}
+.dl span{color:var(--dim);font-size:.9rem}.dl:hover{border-color:var(--amber)}
+.info .dl{background:var(--amber);border-color:var(--amber);color:#1c1407}.info .dl span{color:#4a3208}.info .dl:hover{background:#ffc374}
+.teal .dl{background:var(--teal);border-color:var(--teal);color:#06201c}.teal .dl span{color:#0d423a}.teal .dl:hover{background:#7de0d0}
+.rest{list-style:none;margin:24px 0 88px;padding:0}.rest li{display:grid;grid-template-columns:1fr 1.7fr 1.2fr;gap:12px 40px;align-items:start;padding:28px 0;border-top:1px solid var(--line)}
+.rest p{margin:0;color:var(--dim)}.kind{font-size:.95rem}
+.setup{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px;padding-bottom:72px}ol{padding-left:1.2em;margin:0}li{margin-bottom:8px}.rest li{margin:0}code{font-family:Consolas,monospace;font-size:.95em;color:var(--amber);overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:48px;color:var(--dim);font-size:.95rem}footer p{max-width:80ch}
+@media(max-width:760px){.info,.setup,.rest li{grid-template-columns:1fr}.intro{padding:32px 0 48px}}
+</style></head><body>
+<header><nav><b>Nordlys</b><a href="#fm">FM</a><a href="#klang">Klang</a><a href="#more">More plugins</a><a href="#install">Install</a><a href="https://github.com/kwillu/kwillu.github.io">Source</a></nav>
+<div class="intro"><h1>Free synths and effects with an 80s heart</h1><p>Six VST3 plugins for Windows, made for big pads, string machines and long reverbs. They load in Cubase and other 64-bit VST3 hosts.</p></div></header>
+<main>
+<section class="big" id="fm"><img src="img/nordlys-fm.png" width="1080" height="700" alt="Nordlys FM showing its sound list, tone, filter and effect knobs above a keyboard">
+<div class="info"><div><h2>Nordlys FM</h2><p>A six-operator FM synth with 256 sounds and an analog layer underneath for weight. Pick a category, pick a sound and play. Filter, unison, phaser, chorus, delay and reverb are all on one page.</p><p>It reads DX7 banks, and can export your own sounds back to a real DX7. <a href="img/nordlys-fm-edit.png">See the FM edit page</a>.</p></div>
+<div><audio controls preload="none" src="audio/nordlys-fm.mp3" aria-label="Nordlys FM demo"></audio><a class="dl" href="downloads/Nordlys-FM-1.3.zip" download>Download Nordlys FM 1.3<span>VST3, 0.9 MB</span></a></div></div></section>
+<section class="big teal" id="klang"><img loading="lazy" src="img/nordlys-klang.png" width="1080" height="676" alt="Nordlys Klang showing its two reverbs, Vintage and Sky, with their controls">
+<div class="info"><div><h2>Nordlys Klang</h2><p>Two reverbs in one. Vintage covers classic digital halls, plates and rooms. Sky covers shimmer, cloud, tape echo and other ambient spaces. Use one, or feed the first into the second.</p><p>201 presets, including sets for vocals, drums and 80s sounds.</p></div>
+<div><audio controls preload="none" src="audio/nordlys-klang.mp3" aria-label="Nordlys Klang demo"></audio><a class="dl" href="downloads/Nordlys-Klang-1.1.zip" download>Download Nordlys Klang 1.1<span>VST3, 0.8 MB</span></a></div></div></section>
+<section id="more"><h2>More plugins</h2><ul class="rest"><li><div><h3>Northlight Strings</h3><p class="kind">Instrument</p></div><p>A vintage string ensemble with 8' and 4' registers, ensemble, room and a built-in phaser. Eight sounds, from the plain recording-style strings to a slow, deep phase.</p><a class="dl" href="downloads/Northlight-Strings-1.0.zip" download>Download Northlight Strings<span>VST3, 3.8 MB</span></a></li><li><div><h3>Nordlys 76</h3><p class="kind">Instrument, Norwegian interface</p></div><p>A 1970s string organ: strings and organ registers on two keyboards, ensemble, spring reverb and a phaser, with a knob for how worn the machine is. Eleven sounds.</p><a class="dl" href="downloads/Nordlys-76-1.0.zip" download>Download Nordlys 76<span>VST3, 3.8 MB</span></a></li><li><div><h3>Nordlys Faser</h3><p class="kind">Effect, Norwegian interface</p></div><p>A phaser with few controls: rate, colour, mix and level. Runs free or locked to song tempo, in mono, stereo or wide stereo.</p><a class="dl" href="downloads/Nordlys-Faser-1.0.zip" download>Download Nordlys Faser<span>VST3, 3.2 MB</span></a></li><li><div><h3>Nordlys Ekko</h3><p class="kind">Effect, Norwegian interface</p></div><p>A delay with eleven modes, including analog, tape, reverse, shimmer and a looper. Up to ten seconds, with tap tempo and sync.</p><a class="dl" href="downloads/Nordlys-Ekko-1.0.zip" download>Download Nordlys Ekko<span>VST3, 3.2 MB</span></a></li></ul></section>
+<section class="setup" id="install"><div><h2>Install</h2><ol><li>Unzip the download.</li><li>Copy the <code>.vst3</code> item to <code>C:\Program Files\Common Files\VST3</code></li><li>Restart your host. In Cubase, rescan in Studio &gt; VST Plug-in Manager if the plugin is missing.</li></ol></div>
+<div><h2>Good to know</h2><p>Windows 64-bit only. The plugins are not code-signed, so Windows or your antivirus may ask before opening the files. They come with no warranty.</p><p>Found a problem? <a href="https://github.com/kwillu/kwillu.github.io/issues">Report it on GitHub</a>.</p></div></section>
+</main><footer><p>Source code is on GitHub under GPLv3. Built with JUCE, DPF and NanoVG; Nordlys FM also uses parts of music-synthesizer-for-android (Apache 2.0).</p><p>Independent project, not affiliated with Yamaha or any artist or manufacturer. VST is a registered trademark of Steinberg Media Technologies GmbH.</p></footer></body></html>

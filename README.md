@@ -7,7 +7,6 @@ Free VST3 synths and effects for Windows (64-bit). **Listen and download: https:
 | Nordlys FM 1.3 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.3.zip) |
 | Nordlys Klang 1.1 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.1.zip) |
 | Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |
-| Nordlys 76 | 1970s string organ | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-76-1.0.zip) |
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |
 | Nordlys Ekko 1.2 | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.2.zip) |
 

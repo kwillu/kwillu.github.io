@@ -11,6 +11,8 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |
 | Nordlys Ekko 1.2 | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.2.zip) |
 
+**Samples:** [Eminent 310 Unique Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Eminent-310-Unique-Samples-1.0.zip), 44 string notes sampled from a real Eminent 310 Unique, 24-bit WAV, 287 MB.
+
 ![Nordlys FM](img/nordlys-fm.png)
 
 ## Install

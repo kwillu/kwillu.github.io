@@ -1,11 +1,12 @@
 # Nordlys
 
-Free VST3 synths and effects for Windows (64-bit). **Listen and download: https://kwillu.github.io**
+Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download: https://kwillu.github.io**
 
 | Plugin | Type | Download |
 |---|---|---|
 | Nordlys FM 1.3 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.3.zip) |
-| Nordlys Klang 1.1 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.1.zip) |
+| Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
+| Nordlys Drums 1.0 | Five drum machine styles | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Drums-1.0.zip) |
 | Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |
 | Nordlys Ekko 1.2 | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.2.zip) |
@@ -20,4 +21,4 @@ Unzip, copy the `.vst3` item to `C:\Program Files\Common Files\VST3`, and restar
 
 Source code is in [`source`](source), under [GPLv3](LICENSE). Third-party parts keep their own licences: JUCE, DPF (ISC), NanoVG (zlib), music-synthesizer-for-android (Apache 2.0) and the DejaVu font.
 
-Not affiliated with Yamaha or any artist or manufacturer. VST is a registered trademark of Steinberg Media Technologies GmbH.
+Not affiliated with Yamaha, Korg, Roland or any artist or manufacturer. VST is a registered trademark of Steinberg Media Technologies GmbH.

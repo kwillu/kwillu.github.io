@@ -1,0 +1,7 @@
+# Source code
+
+- `nordlys-fm-source.zip`: Nordlys FM 1.3
+- `nordlys-klang-source.zip`: Nordlys Klang 1.1
+- `juce-plugins-source.zip`: Nordlys Ekko 1.2, Nordlys Faser 1.1 and Northlight Strings 1.0, plus shared code
+
+Licensed under GPLv3. Third-party licences are included in each archive.

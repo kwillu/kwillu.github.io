@@ -3,8 +3,9 @@
 
   build.py <url of MCPERSSO-310U.zip> <Eminent-310-Unique-Samples-1.0.zip> <out.zip>
 
-Only the notes the sampler needs are fetched from the big set (HTTP range requests)."""
-import io, os, subprocess, sys, tempfile, time, urllib.request, zipfile
+Only the notes the sampler needs are fetched from the big set (HTTP range requests). If the server
+cannot do that for such a big file, the whole file is downloaded instead."""
+import http.client, io, os, shutil, subprocess, sys, tempfile, time, urllib.request, zipfile
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -13,7 +14,7 @@ UA = {"User-Agent": "nordlys-sampler-build (https://kwillu.github.io)"}
 class Remote(io.RawIOBase):
     def __init__(self, url):
         r = urllib.request.urlopen(urllib.request.Request(url, headers={**UA, "Range": "bytes=0-0"}), timeout=60)
-        if r.status != 206: raise SystemExit("The server does not support partial downloads")
+        if r.status != 206: raise OSError("The server does not support partial downloads")
         self.url, self.size, self.pos = r.geturl(), int(r.headers["Content-Range"].split("/")[1]), 0
         self.buf, self.at = b"", 0
     def seekable(self): return True
@@ -28,16 +29,27 @@ class Remote(io.RawIOBase):
         if n <= 0: return b""
         if not (self.at <= self.pos and self.pos + n <= self.at + len(self.buf)):
             end = min(self.size, self.pos + max(n, 4 << 20))
-            for t in range(6):
+            for t in range(3):
                 try:
                     q = urllib.request.Request(self.url, headers={**UA, "Range": f"bytes={self.pos}-{end-1}"})
                     self.buf = urllib.request.urlopen(q, timeout=120).read(); self.at = self.pos
                     if len(self.buf) == end - self.pos: break
-                except OSError as e: print("retry", e)
+                except (OSError, http.client.HTTPException) as e: print("retry", e, flush=True)
                 time.sleep(3 * (t + 1))
-            else: raise SystemExit("Download failed")
+            else: raise OSError("Download failed")
         s = self.pos - self.at; self.pos += n
         return self.buf[s:s + n]
+
+def open_set(url, tmp):
+    try: return zipfile.ZipFile(Remote(url))
+    except (OSError, zipfile.BadZipFile) as e: print("Partial download does not work here:", e, "- fetching the whole file", flush=True)
+    p = os.path.join(tmp, "set.zip")
+    for t in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120) as r, open(p, "wb") as f: shutil.copyfileobj(r, f, 1 << 20)
+            print(os.path.getsize(p) // 10**6, "MB", flush=True); return zipfile.ZipFile(p)
+        except (OSError, http.client.HTTPException, zipfile.BadZipFile) as e: print("retry", e, flush=True); time.sleep(20)
+    raise SystemExit("Download failed")
 
 def rate(p):
     return int(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=sample_rate", "-of", "csv=p=0", p]).split()[0])
@@ -52,7 +64,7 @@ def main(url, own, out):
     tmp = tempfile.mkdtemp(); top = "Nordlys Sampler Samples"; jobs = []
     for d in ("raw", "Eminent 310 Organ", "Eminent 310 Unique"): os.makedirs(os.path.join(tmp, d))
     names = dict(l.rstrip("\n").split("\t") for l in open(os.path.join(HERE, "names.tsv"), encoding="utf-8"))
-    z = zipfile.ZipFile(Remote(url)); found = {}
+    z = open_set(url, tmp); found = {}
     for i in z.infolist():
         b = i.filename.rsplit("/", 1)[-1]
         if b in names and i.file_size and (b not in found or i.header_offset < found[b].header_offset): found[b] = i

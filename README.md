@@ -5,11 +5,14 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 | Plugin | Type | Download |
 |---|---|---|
 | Nordlys FM 1.4 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.4.zip) |
+| Nordlys Sampler 1.5 | Sampler with Eminent 310 strings and bass, and recording | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-1.5.zip) |
 | Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
 | Nordlys Drums 1.0 | Five drum machine styles | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Drums-1.0.zip) |
 | Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |
 | Nordlys Ekko 1.2 | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.2.zip) |
+
+**Sounds for Nordlys Sampler:** [Nordlys Sampler Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-Samples-1.0.zip), 283 bass and string notes, 16-bit WAV, 478 MB. Unzip it and choose the folder with Add folder in the sampler. The bass registers and the 8 and 4 foot strings are recorded by Peter Persson ([mcpersso.dk](https://mcpersso.dk/)), the 44 "Unique" strings by kwillu.
 
 **Samples:** [Eminent 310 Unique Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Eminent-310-Unique-Samples-1.0.zip), 44 string notes sampled from a real Eminent 310 Unique, 24-bit WAV, 287 MB.
 

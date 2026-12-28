@@ -1,0 +1,16 @@
+name: Build sampler samples
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: gh release download plugins -p Eminent-310-Unique-Samples-1.0.zip -D /tmp
+      - run: python3 source/sampler-samples/build.py http://mcpersso.dk/310u/MCPERSSO-310U.zip /tmp/Eminent-310-Unique-Samples-1.0.zip /tmp/Nordlys-Sampler-Samples-1.0.zip
+      - run: gh release upload plugins /tmp/Nordlys-Sampler-Samples-1.0.zip --clobber

@@ -4,7 +4,7 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 
 | Plugin | Type | Download |
 |---|---|---|
-| Nordlys FM 1.3 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.3.zip) |
+| Nordlys FM 1.4 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.4.zip) |
 | Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
 | Nordlys Drums 1.0 | Five drum machine styles | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Drums-1.0.zip) |
 | Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |

@@ -1,6 +1,8 @@
 # Source code
 
-- `nordlys-fm-source.zip`: Nordlys FM 1.3
+- `nordlys-fm-source.zip`: Nordlys FM 1.4
+- `nordlys-sampler-source.zip`: Nordlys Sampler 1.5
+- `sampler-samples`: builds the sample pack for Nordlys Sampler
 - `nordlys-klang-source.zip`: Nordlys Klang 1.3
 - `nordlys-drums-source.zip`: Nordlys Drums 1.0
 - `juce-plugins-source.zip`: Nordlys Ekko 1.2, Nordlys Faser 1.1 and Northlight Strings 1.0, plus shared code

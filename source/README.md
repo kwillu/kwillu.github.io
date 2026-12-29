@@ -6,5 +6,6 @@
 - `nordlys-klang-source.zip`: Nordlys Klang 1.3
 - `nordlys-drums-source.zip`: Nordlys Drums 1.0
 - `juce-plugins-source.zip`: Nordlys Ekko 1.2, Nordlys Faser 1.1 and Northlight Strings 1.0, plus shared code
+- `mac`: builds and tests the Mac versions of Sampler, Klang, Ekko and Faser (`build.sh`, needs Xcode)
 
 Licensed under GPLv3. Third-party licences are included in each archive.

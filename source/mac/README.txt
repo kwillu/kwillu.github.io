@@ -1,8 +1,11 @@
-NORDLYS FOR MAC (first version)
+NORDLYS FOR MAC (test version, December 2026)
 
 Nordlys Sampler, Nordlys Klang (reverb), Nordlys Ekko (echo) and Nordlys Faser (phaser).
 VST3 for macOS 10.15 or newer, Intel and Apple Silicon. For Cubase, Ableton Live, Reaper, Studio One and other VST3 hosts.
 Logic Pro and GarageBand cannot use VST3 plugins.
+
+This is the first Mac version. It has been tested automatically on an Intel Mac, not yet by hand in a music program
+and not yet on Apple Silicon. Please tell me how it works: https://github.com/kwillu/kwillu.github.io/issues/1
 
 INSTALL
 1. Close your music program.
@@ -17,7 +20,7 @@ INSTALL
 
 SOUNDS FOR NORDLYS SAMPLER
 The factory sounds need a separate download (478 MB): https://kwillu.github.io
-Unzip it into your Music folder, then press the folder button in Nordlys Sampler and choose the unzipped folder.
+Unzip it into your Music folder, then press ADD FOLDER in Nordlys Sampler and choose the unzipped folder.
 You can also use the sampler with your own WAV files, without that download.
 On a Mac, the sampler records from a track through Side-Chain, not straight from the sound card.
 

@@ -1,0 +1,14 @@
+name: Publish Mac plugins
+on:
+  push:
+    branches: [mac-release]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release upload plugins Nordlys-Mac-*.zip

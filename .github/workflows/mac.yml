@@ -18,7 +18,7 @@ jobs:
       - name: build
         run: mkdir -p /tmp/out && set -o pipefail && bash source/mac/build.sh /tmp/w 2>&1 | tee /tmp/out/build.log
       - name: test
-        if: success()
+        if: ${{ !cancelled() }}
         run: bash source/mac/test.sh /tmp/w /tmp/out 2>&1 | tee /tmp/out/test.log
       - name: keep results
         if: always()

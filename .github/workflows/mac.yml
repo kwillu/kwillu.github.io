@@ -1,0 +1,25 @@
+name: Build Mac plugins
+on:
+  workflow_dispatch:
+  push:
+    branches: [mac]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: build
+        run: mkdir -p /tmp/out && set -o pipefail && bash source/mac/build.sh /tmp/w 2>&1 | tee /tmp/out/build.log
+      - name: test
+        if: success()
+        run: bash source/mac/test.sh /tmp/w /tmp/out 2>&1 | tee /tmp/out/test.log
+      - name: keep results
+        if: always()
+        run: |
+          cp /tmp/w/*.zip /tmp/w/*.log /tmp/out/ || true
+          cd /tmp/out && rm -rf .git && git init -q -b mac-build && git add -A
+          git -c user.name=build -c user.email=build@localhost commit -qm "Mac build results"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mac-build

@@ -7,7 +7,11 @@ permissions:
   contents: write
 jobs:
   build:
-    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-15-intel, macos-15]
+    runs-on: ${{ matrix.os }}
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
@@ -20,6 +24,6 @@ jobs:
         if: always()
         run: |
           cp /tmp/w/*.zip /tmp/w/*.log /tmp/out/ || true
-          cd /tmp/out && rm -rf .git && git init -q -b mac-build && git add -A
+          cd /tmp/out && rm -rf .git && git init -q -b mac-build-${{ matrix.os }} && git add -A
           git -c user.name=build -c user.email=build@localhost commit -qm "Mac build results"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mac-build
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mac-build-${{ matrix.os }}

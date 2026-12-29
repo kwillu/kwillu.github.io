@@ -12,7 +12,7 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |
 | Nordlys Ekko 1.2 | Delay and looper | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Ekko-1.2.zip) |
 
-**Sounds for Nordlys Sampler:** [Nordlys Sampler Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-Samples-1.0.zip), 283 bass and string notes, 16-bit WAV, 478 MB. Unzip it and choose the folder with Add folder in the sampler. The bass registers and the 8 and 4 foot strings are recorded by Peter Persson ([mcpersso.dk](https://mcpersso.dk/)), the 44 "Unique" strings by kwillu.
+**Sounds for Nordlys Sampler:** [Nordlys Sampler Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-Samples-1.0.zip), 283 bass and string notes, 16-bit WAV, 478 MB. Unzip it and choose the folder with Add folder in the sampler. 
 
 **Samples:** [Eminent 310 Unique Samples 1.0](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Eminent-310-Unique-Samples-1.0.zip), 44 string notes sampled from a real Eminent 310 Unique, 24-bit WAV, 287 MB.
 

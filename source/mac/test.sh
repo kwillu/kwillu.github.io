@@ -1,7 +1,7 @@
 #!/bin/bash
 # Loads the finished plugins like a music program does, on both processor types
 W="$1"; O="$2"; HERE="$(cd "$(dirname "$0")" && pwd)"; cd "$O"; F=0
-cp "$HERE/test.mm" "$HERE/cap.mm" "$W/build/sampler/"; (cd "$W/build/sampler" && clang++ -std=gnu++17 -mmacosx-version-min=10.15 -w test.mm cap.mm Mac.mm -framework Cocoa -o /tmp/mactest) && (perl -e 'alarm 120; exec @ARGV' /tmp/mactest || echo "FAIL mac parts")
+cp "$HERE/test.mm" "$HERE/cap.mm" "$W/build/sampler/"; (cd "$W/build/sampler" && clang++ -std=gnu++17 -mmacosx-version-min=10.15 -w test.mm cap.mm Mac.mm -framework Cocoa -framework OpenGL -o /tmp/mactest) && (perl -e 'alarm 120; exec @ARGV' /tmp/mactest || echo "FAIL mac parts")
 [ -f "$W/Nordlys-Mac-1.0.zip" ] || exit 1
 rm -rf "$HOME/Library/Audio/Plug-Ins/VST3"/Nordlys*; mkdir -p "$HOME/Library/Audio/Plug-Ins/VST3" /tmp/z; ditto -x -k "$W/Nordlys-Mac-1.0.zip" /tmp/z; cp -R /tmp/z/Nordlys-Mac/*.vst3 "$HOME/Library/Audio/Plug-Ins/VST3/"
 # test tones in place of the sample pack

@@ -21,7 +21,7 @@ jobs:
           mkdir -p /tmp/w/build/sampler /tmp/w/juce /tmp/out
           git fetch -q --depth 1 origin mac-build-macos-26-intel && git show FETCH_HEAD:Nordlys-Mac-1.0.zip > /tmp/w/Nordlys-Mac-1.0.zip
           unzip -qo source/nordlys-sampler-source.zip -d /tmp/w/build/sampler; unzip -qo source/juce-plugins-source.zip -d /tmp/w/juce
-          cp source/mac/verthost.cpp source/mac/cap.mm /tmp/w/juce/tests/; perl -pi -e 's{tests/verthost.cpp}{tests/verthost.cpp tests/cap.mm}' /tmp/w/juce/CMakeLists.txt
+          cp source/mac/verthost.cpp source/mac/cap.mm /tmp/w/juce/tests/; perl -pi -e 's{tests/verthost.cpp}{tests/verthost.cpp tests/cap.mm)\ntarget_link_libraries(verthost PRIVATE "-framework OpenGL"}' /tmp/w/juce/CMakeLists.txt
       - name: test host
         run: cd /tmp/w && export MACOSX_DEPLOYMENT_TARGET=10.15 && (cmake -S juce -B juce/b -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=10.15 && cmake --build juce/b -j4 --target verthost) > /tmp/out/host.log 2>&1
       - name: test

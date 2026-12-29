@@ -57,10 +57,11 @@ footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:48px;col
 <div><h2>Good to know</h2><p>Windows 64-bit only. The plugins are not code-signed, so Windows or your antivirus may ask before opening the files. They come with no warranty.</p><p>Found a problem? <a href="https://github.com/kwillu/kwillu.github.io/issues">Report it on GitHub</a>.</p></div></section>
 <section class="comments" id="comments"><h2>Comments</h2><p>Tried one of the plugins? Tell me what you think, and say which one you mean. You need a free GitHub account to write.</p><a class="dl" href="https://github.com/kwillu/kwillu.github.io/issues/1">Write a comment</a><ul id="comment-list" aria-live="polite"></ul></section>
 </main><footer><p>Source code is on GitHub under GPLv3. Built with JUCE, DPF and NanoVG; Nordlys FM also uses parts of music-synthesizer-for-android (Apache 2.0).</p><p>Independent project, not affiliated with Yamaha, Korg, Roland, Eminent or any artist or manufacturer, including Jean-Michel Jarre. VST is a registered trademark of Steinberg Media Technologies GmbH.</p></footer><script>
-// Download counts from GitHub Releases. If GitHub can't be reached, the page just leaves them out.
+// Download counts from GitHub Releases, added up over all versions of each file. Keep old versions in the release, or their counts are lost. If GitHub can't be reached, the page just leaves them out.
 fetch("https://api.github.com/repos/kwillu/kwillu.github.io/releases/tags/plugins").then(r=>r.ok?r.json():Promise.reject()).then(d=>{
-  const n=Object.fromEntries(d.assets.map(a=>[a.name,a.download_count]));
-  document.querySelectorAll("a.dl").forEach(a=>{const c=n[a.href.split("/").pop()];
+  const k=f=>f.replace(/-\d[\d.]*\.zip$/,""),n={};
+  d.assets.forEach(a=>{n[k(a.name)]=(n[k(a.name)]||0)+a.download_count});
+  document.querySelectorAll("a.dl").forEach(a=>{const c=n[k(a.href.split("/").pop())];
     if(c!==undefined)a.querySelector("span").textContent+=", "+c.toLocaleString("en")+(c===1?" download":" downloads")});
 }).catch(()=>{});
 // Newest comments from the GitHub thread, shown as plain text.

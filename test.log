@@ -1,0 +1,84 @@
+OK   drop attached
+OK   files accepted
+OK   files dropped
+OK   paths arrive
+OK   detached
+OK   attached again
+OK   main queue runs
+FAIL system has an open panel
+source/mac/test.sh: line 4: 10255 Alarm clock: 14         perl -e 'alarm 120; exec @ARGV' /tmp/mactest
+FAIL mac parts
+OK   pluginval Sampler x86_64
+view JUCEView_a06270052fe5aaa5 1102x678 hidden 0 layer 1
+  view JuceInnerNSView_ae31d0e5d77ba507 1100x650 hidden 0 layer 0
+    view NordlysSamplerDrop_0x1093b2a98_0x109372a38 1100x650 hidden 0 layer 0
+      view DGL_1798573862_PuglOpenGLView 1100x650 hidden 0 layer 1
+   GL 0x600000c598a0 renderer Apple Software Renderer version 2.1 APPLE-23.1.1 error 0
+   front mean 73.26 error 0
+   back mean 73.26 error 1282
+[dpf] DPF warning: asked to delete component while audio processor still active (refcount 1)
+[dpf] DPF warning: asked to delete component while edit controller still active (refcount 1)
+[dpf] createNextWindow 1100 650 1.000000
+== Sampler x86_64
+OK   skanning: Nordlys Sampler / Instrument|Sampler|Stereo
+OK   opprettet 
+OK   lyd, topp 0.52, tid 0.7 % av en kjerne
+OK   tilstand 6680 byte
+OK   2147 parametere
+OK   vindu
+OK   stoerrelse 1100x650
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Klang x86_64
+view JUCEView_83148f3de54c1829 1082x703 hidden 0 layer 1
+  view JuceInnerNSView_9b222759394edb15 1080x675 hidden 0 layer 0
+    view DGL_1798573862_PuglWrapperView 1080x675 hidden 0 layer 0
+      view DGL_1798573862_PuglOpenGLView 1080x675 hidden 0 layer 1
+   GL 0x60000028ad80 renderer Apple Software Renderer version 2.1 APPLE-23.1.1 error 0
+   front mean 37.01 error 0
+   back mean 37.01 error 1282
+[dpf] DPF warning: asked to delete component while audio processor still active (refcount 1)
+[dpf] DPF warning: asked to delete component while edit controller still active (refcount 1)
+[dpf] createNextWindow 1080 676 1.000000
+== Klang x86_64
+OK   skanning: Nordlys Klang / Fx|Reverb|Stereo
+OK   opprettet 
+OK   lyd, topp 0.43, tid 8.1 % av en kjerne
+OK   tilstand 1291 byte
+OK   66 parametere
+OK   vindu
+OK   stoerrelse 1080x676
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Ekko x86_64
+view JUCEView_f7ade90ba9136c84 562x588 hidden 0 layer 1
+  view JuceInnerNSView_d63bb243a3306e7d 560x560 hidden 0 layer 0
+    view JUCEView_ebe217e00666cffc 560x560 hidden 0 layer 1
+== Ekko x86_64
+OK   skanning: Nordlys Ekko / Fx|Delay
+OK   opprettet 
+OK   lyd, topp 0.36, tid 1.2 % av en kjerne
+OK   tilstand 795 byte
+OK   12 parametere
+OK   vindu
+OK   stoerrelse 560x560
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Faser x86_64
+view JUCEView_e61700fce2cf0930 442x668 hidden 0 layer 1
+  view JuceInnerNSView_5d9831e12d5068e9 440x640 hidden 0 layer 0
+    view JUCEView_b46ab68fc6041c9a 440x640 hidden 0 layer 1
+== Faser x86_64
+OK   skanning: Nordlys Faser / Fx|Modulation
+OK   opprettet 
+OK   lyd, topp 0.51, tid 0.6 % av en kjerne
+OK   tilstand 619 byte
+OK   9 parametere
+OK   vindu
+OK   stoerrelse 440x640
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

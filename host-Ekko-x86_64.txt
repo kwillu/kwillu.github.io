@@ -1,0 +1,10 @@
+OK   skanning: Nordlys Ekko / Fx|Delay
+OK   opprettet 
+OK   lyd, topp 0.36, tid 1.2 % av en kjerne
+OK   tilstand 795 byte
+OK   12 parametere
+OK   vindu
+OK   stoerrelse 560x560
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

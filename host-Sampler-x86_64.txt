@@ -1,0 +1,10 @@
+OK   skanning: Nordlys Sampler / Instrument|Sampler|Stereo
+OK   opprettet 
+OK   lyd, topp 0.52, tid 0.7 % av en kjerne
+OK   tilstand 6680 byte
+OK   2147 parametere
+OK   vindu
+OK   stoerrelse 1100x650
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

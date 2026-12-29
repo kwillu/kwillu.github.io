@@ -1,0 +1,10 @@
+OK   skanning: Nordlys Klang / Fx|Reverb|Stereo
+OK   opprettet 
+OK   lyd, topp 0.43, tid 8.0 % av en kjerne
+OK   tilstand 1291 byte
+OK   66 parametere
+OK   vindu
+OK   stoerrelse 1080x676
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

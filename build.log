@@ -1,0 +1,80 @@
+Compiling Plugin.cpp
+Compiling DistrhoUI_macOS.mm (NordlysKlang)
+Compiling UI.cpp
+Compiling DistrhoPluginMain.cpp (VST3)
+Compiling DistrhoUIMain.cpp (VST3)
+/Applications/Xcode_26.6.app/Contents/Developer/usr/bin/make -C ../../dpf/dgl opengl
+Compiling src/Application.cpp
+Compiling src/ApplicationPrivateData.cpp
+Compiling src/Color.cpp
+Compiling src/EventHandlers.cpp
+Compiling src/Geometry.cpp
+Compiling src/ImageBase.cpp
+Compiling src/ImageBaseWidgets.cpp
+Compiling src/Layout.cpp
+Compiling src/Resources.cpp
+Compiling src/SubWidget.cpp
+Compiling src/SubWidgetPrivateData.cpp
+Compiling src/TopLevelWidget.cpp
+Compiling src/TopLevelWidgetPrivateData.cpp
+Compiling src/Widget.cpp
+Compiling src/WidgetPrivateData.cpp
+Compiling src/Window.cpp
+Compiling src/WindowPrivateData.cpp
+Compiling src/OpenGL.cpp (OpenGL variant)
+Compiling src/OpenGL2.cpp (OpenGL variant)
+Compiling src/NanoVG.cpp (OpenGL variant)
+Compiling src/pugl.mm (OpenGL variant)
+Creating libdgl-opengl.a
+ranlib: warning: '../build/libdgl-opengl.a' will be fat and ar(1) will not be able to operate on it
+Creating VST3 plugin for NordlysKlang
+Compiling Plugin.cpp
+Compiling UI.cpp
+Compiling Mac.mm
+Compiling DistrhoUI_macOS.mm (NordlysSampler)
+In file included from Mac.mm:4:
+./Smp.hpp:22:68: warning: inline function 'smp::newName' is not defined [-Wundefined-inline]
+   22 | inline std::string oldName(const std::string&); inline std::string newName(const std::string&);
+      |                                                                    ^
+./Smp.hpp:103:1193: note: used here
+  103 |   bool parse(const std::string& t){ std::istringstream f(t); std::string l; if(!std::getline(f,l)||l.compare(0,14,"NORDLYSSAMPLER")) return false; z.clear(); parts.clear(); for(int i=pEns;i<kNumParams;i++) P[i]=kDefs[i].def; while(std::getline(f,l)){ if(!l.empty()&&l.back()=='\r') l.pop_back(); const size_t e=l.find('='); if(e==std::string::npos) continue; const std::string k=l.substr(0,e),v=l.substr(e+1); if(k=="name") name=v; else if(k=="group") group=v; else if(k=="part"){ const size_t a=v.find('|'),b=a==std::string::npos?a:v.find('|',a+1); if(a==3&&b!=std::string::npos&&parts.size()<(size_t)kRegs){ Part p; p.bass=v[0]=='1'; p.ens=v[1]=='1'; p.even=v[2]=='1'; p.group=v.substr(a+1,b-a-1); p.name=v.substr(b+1); if(p.name=="My Strings"&&p.group=="STRINGS") p.name="Kwillu Strings"; parts.push_back(p); } } else if(k=="sample"||k=="psample"){ Item q; int on=0; char c; std::istringstream s(v); s.imbue(std::locale::classic()); if(k=="psample"&&!(s>>q.part>>c>>q.var>>c)) continue; if(!(s>>q.root>>c>>on>>c>>q.l.s>>c>>q.l.e>>c>>q.l.r>>c)||z.size()>=2000||q.part<0||q.part>=kRegs||q.var<0||q.var>1) continue; std::getline(s,q.file); if(q.file.compare(0,14,"MCPERSSO 310U/")==0) q.file=newName(q.file); q.root=std::max(0,std::min(127,q.root)); q.l.on=on; if(!q.file.empty()&&q.file.find("..")==std::string::npos) z.push_back(q); } else for(int i=0;i<kNumParams;i++) if(k==kDefs[i].sym){ std::istringstream s(v); s.imbue(std::locale::classic()); float a; if(s>>a) P[i]=clampP(i,a); } } if(parts.empty()) parts.push_back(Part{"Sample","",false,false,false}); for(auto& q:z) if(q.part>=(int)parts.size()) q.part=0; return true; } };
+      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^
+./Smp.hpp:22:20: warning: inline function 'smp::oldName' is not defined [-Wundefined-inline]
+   22 | inline std::string oldName(const std::string&); inline std::string newName(const std::string&);
+      |                    ^
+./Smp.hpp:112:256: note: used here
+  112 | inline fs::path fileOf(const Item& q,const std::map<std::string,std::string>& m){ const size_t e=q.file.find('/'); std::error_code ec; const fs::path own=dirSamples()/U(q.file); if(e==std::string::npos||fs::exists(own,ec)) return own; const std::string o=oldName(q.file); for(const std::string& k:{q.file.substr(0,e),std::string("MCPERSSO 310U")}){ auto i=m.find(k); if(i==m.end()) continue; const fs::path d=U(i->second); if(fs::exists(d/U(q.file.substr(e+1)),ec)) return d/U(q.file.substr(e+1)); if(!o.empty()&&fs::exists(d/U(o),ec)) return d/U(o); } return own; }
+      |                                                                                                                                                                                                                                                                ^
+2 warnings generated.
+Compiling DistrhoPluginMain.cpp (VST3)
+In file included from Mac.mm:4:
+./Smp.hpp:22:68: warning: inline function 'smp::newName' is not defined [-Wundefined-inline]
+   22 | inline std::string oldName(const std::string&); inline std::string newName(const std::string&);
+      |                                                                    ^
+./Smp.hpp:103:1193: note: used here
+  103 |   bool parse(const std::string& t){ std::istringstream f(t); std::string l; if(!std::getline(f,l)||l.compare(0,14,"NORDLYSSAMPLER")) return false; z.clear(); parts.clear(); for(int i=pEns;i<kNumParams;i++) P[i]=kDefs[i].def; while(std::getline(f,l)){ if(!l.empty()&&l.back()=='\r') l.pop_back(); const size_t e=l.find('='); if(e==std::string::npos) continue; const std::string k=l.substr(0,e),v=l.substr(e+1); if(k=="name") name=v; else if(k=="group") group=v; else if(k=="part"){ const size_t a=v.find('|'),b=a==std::string::npos?a:v.find('|',a+1); if(a==3&&b!=std::string::npos&&parts.size()<(size_t)kRegs){ Part p; p.bass=v[0]=='1'; p.ens=v[1]=='1'; p.even=v[2]=='1'; p.group=v.substr(a+1,b-a-1); p.name=v.substr(b+1); if(p.name=="My Strings"&&p.group=="STRINGS") p.name="Kwillu Strings"; parts.push_back(p); } } else if(k=="sample"||k=="psample"){ Item q; int on=0; char c; std::istringstream s(v); s.imbue(std::locale::classic()); if(k=="psample"&&!(s>>q.part>>c>>q.var>>c)) continue; if(!(s>>q.root>>c>>on>>c>>q.l.s>>c>>q.l.e>>c>>q.l.r>>c)||z.size()>=2000||q.part<0||q.part>=kRegs||q.var<0||q.var>1) continue; std::getline(s,q.file); if(q.file.compare(0,14,"MCPERSSO 310U/")==0) q.file=newName(q.file); q.root=std::max(0,std::min(127,q.root)); q.l.on=on; if(!q.file.empty()&&q.file.find("..")==std::string::npos) z.push_back(q); } else for(int i=0;i<kNumParams;i++) if(k==kDefs[i].sym){ std::istringstream s(v); s.imbue(std::locale::classic()); float a; if(s>>a) P[i]=clampP(i,a); } } if(parts.empty()) parts.push_back(Part{"Sample","",false,false,false}); for(auto& q:z) if(q.part>=(int)parts.size()) q.part=0; return true; } };
+      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         ^
+./Smp.hpp:22:20: warning: inline function 'smp::oldName' is not defined [-Wundefined-inline]
+   22 | inline std::string oldName(const std::string&); inline std::string newName(const std::string&);
+      |                    ^
+./Smp.hpp:112:256: note: used here
+  112 | inline fs::path fileOf(const Item& q,const std::map<std::string,std::string>& m){ const size_t e=q.file.find('/'); std::error_code ec; const fs::path own=dirSamples()/U(q.file); if(e==std::string::npos||fs::exists(own,ec)) return own; const std::string o=oldName(q.file); for(const std::string& k:{q.file.substr(0,e),std::string("MCPERSSO 310U")}){ auto i=m.find(k); if(i==m.end()) continue; const fs::path d=U(i->second); if(fs::exists(d/U(q.file.substr(e+1)),ec)) return d/U(q.file.substr(e+1)); if(!o.empty()&&fs::exists(d/U(o),ec)) return d/U(o); } return own; }
+      |                                                                                                                                                                                                                                                                ^
+2 warnings generated.
+Compiling DistrhoUIMain.cpp (VST3)
+Creating VST3 plugin for NordlysSampler
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip: warning: changes being made to the file will invalidate the code signature in: /private/tmp/w/Nordlys-Mac/Nordlys Ekko.vst3/Contents/MacOS/Nordlys Ekko (for architecture x86_64)
+_libcd_validate_codedirectory: code directory has unexpected page size: 14
+
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip: warning: changes being made to the file will invalidate the code signature in: /private/tmp/w/Nordlys-Mac/Nordlys Ekko.vst3/Contents/MacOS/Nordlys Ekko (for architecture arm64)
+/tmp/w/Nordlys-Mac/Nordlys Ekko.vst3: replacing existing signature
+x86_64 arm64
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip: warning: changes being made to the file will invalidate the code signature in: /private/tmp/w/Nordlys-Mac/Nordlys Faser.vst3/Contents/MacOS/Nordlys Faser (for architecture x86_64)
+_libcd_validate_codedirectory: code directory has unexpected page size: 14
+
+/Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip: warning: changes being made to the file will invalidate the code signature in: /private/tmp/w/Nordlys-Mac/Nordlys Faser.vst3/Contents/MacOS/Nordlys Faser (for architecture arm64)
+/tmp/w/Nordlys-Mac/Nordlys Faser.vst3: replacing existing signature
+x86_64 arm64
+x86_64 arm64
+x86_64 arm64
+-rw-r--r--  1 runner  wheel  13357504 Dec 29 20:08 Nordlys-Mac-1.0.zip

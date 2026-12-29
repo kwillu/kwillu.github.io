@@ -1,0 +1,10 @@
+OK   skanning: Nordlys Faser / Fx|Modulation
+OK   opprettet 
+OK   lyd, topp 0.51, tid 0.5 % av en kjerne
+OK   tilstand 619 byte
+OK   9 parametere
+OK   vindu
+OK   stoerrelse 440x640
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

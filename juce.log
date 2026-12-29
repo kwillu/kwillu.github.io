@@ -1,0 +1,281 @@
+[  9%] Building CXX object CMakeFiles/NordlysFaser.dir/src/Look.cpp.o
+[  9%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
+[ 14%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
+[ 14%] Building CXX object CMakeFiles/NordlysFaser.dir/fx/Faser.cpp.o
+[ 14%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 19%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 23%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 28%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 28%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+[ 33%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+[ 38%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 38%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 42%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 47%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 52%] Building CXX object CMakeFiles/NordlysFaser.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 52%] Linking CXX static library "NordlysFaser_artefacts/Release/libNordlys Faser_SharedCode.a"
+[ 52%] Built target NordlysFaser
+[ 57%] Generating NordlysFaser_artefacts/JuceLibraryCode/NordlysFaser_VST3/PkgInfo
+[ 61%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 66%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 66%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 71%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 85%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 85%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 85%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 85%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 90%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 95%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+[ 95%] Building CXX object CMakeFiles/NordlysFaser_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp:42:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+2 warnings generated.
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp:42:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+2 warnings generated.
+[100%] Linking CXX CFBundle shared module "NordlysFaser_artefacts/Release/VST3/Nordlys Faser.vst3/Contents/MacOS/Nordlys Faser"
+/tmp/w/juce/b/NordlysFaser_artefacts/Release/VST3/Nordlys Faser.vst3: code object is not signed at all
+In architecture: x86_64
+-- Replacing invalid signature with ad-hoc signature
+removing moduleinfo.json
+[100%] Built target NordlysFaser_VST3
+[  4%] Building CXX object CMakeFiles/NordlysEkko.dir/ekko/Ekko.cpp.o
+[  4%] Building CXX object CMakeFiles/NordlysEkko.dir/src/Look.cpp.o
+[  9%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
+[ 13%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
+[ 18%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+[ 18%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+[ 22%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+[ 27%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 31%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+[ 31%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+[ 36%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 40%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 45%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 45%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 50%] Building CXX object CMakeFiles/NordlysEkko.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+[ 54%] Linking CXX static library "NordlysEkko_artefacts/Release/libNordlys Ekko_SharedCode.a"
+[ 54%] Built target NordlysEkko
+[ 59%] Generating NordlysEkko_artefacts/JuceLibraryCode/NordlysEkko_VST3/PkgInfo
+[ 59%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX_utils.cpp.o
+[ 68%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Standalone.cpp.o
+[ 68%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_ARA.cpp.o
+[ 72%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_Unity.cpp.o
+[ 72%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AAX.mm.o
+[ 77%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_1.mm.o
+[ 81%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AU_2.mm.o
+[ 86%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_AUv3.mm.o
+[ 86%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_LV2.mm.o
+[ 90%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST2.mm.o
+[ 95%] Building CXX object CMakeFiles/NordlysEkko_VST3.dir/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm.o
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp:42:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+2 warnings generated.
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_plugin_client/juce_audio_plugin_client_VST3.cpp:42:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+2 warnings generated.
+[100%] Linking CXX CFBundle shared module "NordlysEkko_artefacts/Release/VST3/Nordlys Ekko.vst3/Contents/MacOS/Nordlys Ekko"
+/tmp/w/juce/b/NordlysEkko_artefacts/Release/VST3/Nordlys Ekko.vst3: code object is not signed at all
+In architecture: x86_64
+-- Replacing invalid signature with ad-hoc signature
+removing moduleinfo.json
+[100%] Built target NordlysEkko_VST3
+[  7%] Generating verthost_artefacts/JuceLibraryCode/verthost/PkgInfo
+[ 23%] Building CXX object CMakeFiles/verthost.dir/tests/verthost.cpp.o
+[ 23%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_utils/juce_audio_utils.mm.o
+[ 30%] Building CXX object CMakeFiles/verthost.dir/tests/cap.mm.o
+[ 30%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_ara.cpp.o
+[ 30%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors_lv2_libs.cpp.o
+[ 38%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm.o
+/tmp/w/juce/tests/verthost.cpp:27:1: warning: 'main' should not be 'extern "C"' [-Wmain]
+   27 | START_JUCE_APPLICATION(App)
+      | ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:165:6: note: expanded from macro 'START_JUCE_APPLICATION'
+  165 |      JUCE_MAIN_FUNCTION_DEFINITION \
+      |      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:140:16: note: expanded from macro 'JUCE_MAIN_FUNCTION_DEFINITION'
+  140 |     extern "C" JUCE_MAIN_FUNCTION \
+      |                ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:100:40: note: expanded from macro 'JUCE_MAIN_FUNCTION'
+  100 |   #define JUCE_MAIN_FUNCTION       int main (int argc, char* argv[])
+      |                                        ^
+[ 46%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_gui_extra/juce_gui_extra.mm.o
+1 warning generated.
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp:207:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3PluginFormat.cpp:28:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+/tmp/w/juce/tests/verthost.cpp:27:1: warning: 'main' should not be 'extern "C"' [-Wmain]
+   27 | START_JUCE_APPLICATION(App)
+      | ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:165:6: note: expanded from macro 'START_JUCE_APPLICATION'
+  165 |      JUCE_MAIN_FUNCTION_DEFINITION \
+      |      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:140:16: note: expanded from macro 'JUCE_MAIN_FUNCTION_DEFINITION'
+  140 |     extern "C" JUCE_MAIN_FUNCTION \
+      |                ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_events/messages/juce_Initialisation.h:100:40: note: expanded from macro 'JUCE_MAIN_FUNCTION'
+  100 |   #define JUCE_MAIN_FUNCTION       int main (int argc, char* argv[])
+      |                                        ^
+1 warning generated.
+[ 53%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.mm.o
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp:41:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.h:57:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:60:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_graphics/juce_graphics.h:58:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_core/juce_core.h:204:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_core/system/juce_StandardHeader.h:56:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:203:
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wstring_convert.h:179:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+  179 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/public.sdk/source/vst/utility/stringconvert.cpp:125:22: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  125 |         return converter ().to_bytes (reinterpret_cast<const UTF16Type*> (str.data ()),
+      |                             ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wstring_convert.h:34:7: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+   34 | class _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |       ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:581:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  581 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+[ 53%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_graphics/juce_graphics.mm.o
+[ 61%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_events/juce_events.mm.o
+3 warnings generated.
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp:207:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3PluginFormat.cpp:28:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/juce_VST3Headers.h:134:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/base/source/fstring.cpp:41:
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:50:31: note: explicitly cast the pointer to silence this warning
+   50 |         inline FVariant () { memset (this, 0, sizeof (FVariant)); }
+      |                                      ^
+      |                                      (void*)
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: warning: first argument in call to 'memset' is a pointer to non-trivially copyable type 'Steinberg::FVariant' [-Wnontrivial-memcall]
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/pluginterfaces/base/fvariant.h:259:10: note: explicitly cast the pointer to silence this warning
+  259 |         memset (this, 0, sizeof (FVariant));
+      |                 ^
+      |                 (void*)
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.mm:26:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.cpp:41:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/juce_audio_processors.h:57:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_gui_basics/juce_gui_basics.h:60:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_graphics/juce_graphics.h:58:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_core/juce_core.h:204:
+In file included from /tmp/w/juce/b/_deps/juce-src/modules/juce_core/system/juce_StandardHeader.h:56:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/functional:601:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/vector:363:
+In file included from /Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/locale:203:
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wstring_convert.h:179:1: warning: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' is deprecated [-Wdeprecated-declarations]
+  179 | wstring_convert<_Codecvt, _Elem, _WideAlloc, _ByteAlloc>::to_bytes(const _Elem* __frm, const _Elem* __frm_end) {
+      | ^
+/tmp/w/juce/b/_deps/juce-src/modules/juce_audio_processors/format_types/VST3_SDK/public.sdk/source/vst/utility/stringconvert.cpp:125:22: note: in instantiation of member function 'std::wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>::to_bytes' requested here
+  125 |         return converter ().to_bytes (reinterpret_cast<const UTF16Type*> (str.data ()),
+      |                             ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__locale_dir/wstring_convert.h:34:7: note: 'wstring_convert<std::codecvt_utf8_utf16<char16_t>, char16_t>' has been explicitly marked deprecated here
+   34 | class _LIBCPP_DEPRECATED_IN_CXX17 wstring_convert {
+      |       ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:581:41: note: expanded from macro '_LIBCPP_DEPRECATED_IN_CXX17'
+  581 | #    define _LIBCPP_DEPRECATED_IN_CXX17 _LIBCPP_DEPRECATED
+      |                                         ^
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__config:554:49: note: expanded from macro '_LIBCPP_DEPRECATED'
+  554 | #      define _LIBCPP_DEPRECATED __attribute__((__deprecated__))
+      |                                                 ^
+[ 69%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_core/juce_core.mm.o
+3 warnings generated.
+[ 76%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_data_structures/juce_data_structures.mm.o
+[ 76%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_basics/juce_audio_basics.mm.o
+[ 84%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_formats/juce_audio_formats.mm.o
+[ 92%] Building CXX object CMakeFiles/verthost.dir/_deps/juce-src/modules/juce_audio_devices/juce_audio_devices.mm.o
+Copying OS X content verthost_artefacts/Release/verthost.app/Contents/Resources/RecentFilesMenuTemplate.nib
+[100%] Linking CXX executable verthost_artefacts/Release/verthost.app/Contents/MacOS/verthost
+[100%] Built target verthost

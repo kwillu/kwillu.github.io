@@ -1,0 +1,84 @@
+OK   drop attached
+OK   files accepted
+OK   files dropped
+OK   paths arrive
+OK   detached
+OK   attached again
+OK   main queue runs
+FAIL system has an open panel
+window visible 1 screens 1
+OK   open panel
+   window NSWindow visible 1 sheet 0
+   window NSOpenPanel visible 1 sheet 1
+OK   answer after cancel
+OK   ready again
+OK   folder panel
+   window NSWindow visible 1 sheet 0
+   window NSOpenPanel visible 0 sheet 0
+   window NSOpenPanel visible 1 sheet 1
+OK   answer after cancel
+OK   ready again
+OK   save panel
+   window NSWindow visible 1 sheet 0
+   window NSOpenPanel visible 0 sheet 0
+   window NSOpenPanel visible 0 sheet 0
+   window NSSavePanel visible 1 sheet 1
+OK   suggested name
+OK   answer after cancel
+OK   ready again
+DONE 1 failed
+FAIL mac parts
+OK   pluginval Sampler x86_64
+[dpf] DPF warning: asked to delete component while audio processor still active (refcount 1)
+[dpf] DPF warning: asked to delete component while edit controller still active (refcount 1)
+[dpf] createNextWindow 1100 650 1.000000
+== Sampler x86_64
+OK   skanning: Nordlys Sampler / Instrument|Sampler|Stereo
+OK   opprettet 
+OK   lyd, topp 0.52, tid 0.8 % av en kjerne
+OK   tilstand 6680 byte
+OK   2147 parametere
+OK   vindu
+OK   stoerrelse 1100x650
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Klang x86_64
+[dpf] DPF warning: asked to delete component while audio processor still active (refcount 1)
+[dpf] DPF warning: asked to delete component while edit controller still active (refcount 1)
+[dpf] createNextWindow 1080 676 1.000000
+== Klang x86_64
+OK   skanning: Nordlys Klang / Fx|Reverb|Stereo
+OK   opprettet 
+OK   lyd, topp 0.43, tid 8.0 % av en kjerne
+OK   tilstand 1291 byte
+OK   66 parametere
+OK   vindu
+OK   stoerrelse 1080x676
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Ekko x86_64
+== Ekko x86_64
+OK   skanning: Nordlys Ekko / Fx|Delay
+OK   opprettet 
+OK   lyd, topp 0.36, tid 0.9 % av en kjerne
+OK   tilstand 795 byte
+OK   12 parametere
+OK   vindu
+OK   stoerrelse 560x560
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil
+OK   pluginval Faser x86_64
+== Faser x86_64
+OK   skanning: Nordlys Faser / Fx|Modulation
+OK   opprettet 
+OK   lyd, topp 0.51, tid 0.5 % av en kjerne
+OK   tilstand 619 byte
+OK   9 parametere
+OK   vindu
+OK   stoerrelse 440x640
+OK   vindu lukket
+OK   lastet ut
+FERDIG 0 feil

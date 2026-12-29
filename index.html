@@ -24,9 +24,10 @@ nav{display:flex;flex-wrap:wrap;gap:8px 28px;padding:24px 0}nav b{font-weight:40
 .rest p{margin:0;color:var(--dim)}.kind{font-size:.95rem}
 .setup{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px;padding-bottom:72px}ol{padding-left:1.2em;margin:0}li{margin-bottom:8px}.rest li{margin:0}code{font-family:Consolas,monospace;font-size:.95em;color:var(--amber);overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:48px;color:var(--dim);font-size:.95rem}footer p{max-width:80ch}
+.comments{padding-bottom:88px}.comments>p{color:var(--dim)}.comments .dl{display:inline-flex;background:var(--amber);border-color:var(--amber);color:#1c1407}.comments .dl:hover{background:#ffc374}.comments ul{list-style:none;margin:28px 0 0;padding:0}.comments li{padding:20px 0;margin:0;border-top:1px solid var(--line)}.comments li p{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}.comments time{color:var(--dim);font-size:.95rem;margin-left:12px}
 @media(max-width:760px){.more,.steps,.jarre,.info,.setup,.pair,.rest li{grid-template-columns:1fr}.pair img{height:auto;max-height:520px}.intro{padding:32px 0 48px}}
 </style></head><body>
-<header><nav><b>Nordlys</b><a href="#fm">FM</a><a href="#sampler">Sampler</a><a href="#klang">Klang</a><a href="#drums">Drums</a><a href="#effects">Ekko and Faser</a><a href="#more">Strings</a><a href="#samples">Samples</a><a href="#install">Install</a><a href="https://github.com/kwillu/kwillu.github.io">Source</a></nav>
+<header><nav><b>Nordlys</b><a href="#fm">FM</a><a href="#sampler">Sampler</a><a href="#klang">Klang</a><a href="#drums">Drums</a><a href="#effects">Ekko and Faser</a><a href="#more">Strings</a><a href="#samples">Samples</a><a href="#install">Install</a><a href="#comments">Comments</a><a href="https://github.com/kwillu/kwillu.github.io">Source</a></nav>
 <div class="intro"><h1>Free synths, drums and effects with an 80s heart</h1><p>Seven VST3 plugins for Windows, made for big pads, string machines and long reverbs. They load in Cubase and other 64-bit VST3 hosts. There is also a free sample pack from a real Eminent 310.</p></div></header>
 <main>
 <section class="big" id="fm"><img src="img/nordlys-fm.png" width="1080" height="700" alt="Nordlys FM showing its sound list, tone, filter and effect knobs above a keyboard">
@@ -54,6 +55,7 @@ footer{border-top:1px solid var(--line);padding-top:28px;padding-bottom:48px;col
 <section id="more"><h2>Strings and samples</h2><ul class="rest"><li><div><h3>Nordlys Sampler Samples</h3><p class="kind">Sounds for Nordlys Sampler</p></div><p>Everything the sampler needs: 44 string notes from my own Eminent 310, plus four bass and five string registers recorded by another Eminent 310U owner, who lets people copy and share them.</p><a class="dl" href="https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-Samples-1.0.zip">Download the sampler sounds<span>WAV, 478 MB</span></a></li><li id="samples"><div><h3>Eminent 310 Unique Samples</h3><p class="kind">Sample pack</p></div><p>Real strings, sampled from my own Eminent 310 Unique. 44 notes from F2 to C6, each as a 24-bit stereo WAV with no effects added. Comes with a program for the free TX16Wx sampler and one for Kontakt. Free to use in your music.</p><a class="dl" href="https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Eminent-310-Unique-Samples-1.0.zip">Download the samples<span>WAV, 287 MB</span></a></li><li><div><h3>Northlight Strings</h3><p class="kind">Instrument</p></div><p>A vintage string ensemble with 8' and 4' registers, ensemble, room and a built-in phaser. Eight sounds, from the plain recording-style strings to a slow, deep phase.</p><a class="dl" href="https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip">Download Northlight Strings<span>VST3, 3.8 MB</span></a></li></ul></section>
 <section class="setup" id="install"><div><h2>Install</h2><ol><li>Unzip the download.</li><li>Copy the <code>.vst3</code> item to <code>C:\Program Files\Common Files\VST3</code></li><li>Restart your host. In Cubase, rescan in Studio &gt; VST Plug-in Manager if the plugin is missing.</li></ol></div>
 <div><h2>Good to know</h2><p>Windows 64-bit only. The plugins are not code-signed, so Windows or your antivirus may ask before opening the files. They come with no warranty.</p><p>Found a problem? <a href="https://github.com/kwillu/kwillu.github.io/issues">Report it on GitHub</a>.</p></div></section>
+<section class="comments" id="comments"><h2>Comments</h2><p>Tried one of the plugins? Tell me what you think, and say which one you mean. You need a free GitHub account to write.</p><a class="dl" href="https://github.com/kwillu/kwillu.github.io/issues/1">Write a comment</a><ul id="comment-list" aria-live="polite"></ul></section>
 </main><footer><p>Source code is on GitHub under GPLv3. Built with JUCE, DPF and NanoVG; Nordlys FM also uses parts of music-synthesizer-for-android (Apache 2.0).</p><p>Independent project, not affiliated with Yamaha, Korg, Roland, Eminent or any artist or manufacturer, including Jean-Michel Jarre. VST is a registered trademark of Steinberg Media Technologies GmbH.</p></footer><script>
 // Download counts from GitHub Releases. If GitHub can't be reached, the page just leaves them out.
 fetch("https://api.github.com/repos/kwillu/kwillu.github.io/releases/tags/plugins").then(r=>r.ok?r.json():Promise.reject()).then(d=>{
@@ -61,4 +63,18 @@ fetch("https://api.github.com/repos/kwillu/kwillu.github.io/releases/tags/plugin
   document.querySelectorAll("a.dl").forEach(a=>{const c=n[a.href.split("/").pop()];
     if(c!==undefined)a.querySelector("span").textContent+=", "+c.toLocaleString("en")+(c===1?" download":" downloads")});
 }).catch(()=>{});
+// Newest comments from the GitHub thread, shown as plain text.
+(async()=>{
+  const u="https://api.github.com/repos/kwillu/kwillu.github.io/issues/1";
+  const get=async x=>{const r=await fetch(x);if(!r.ok)throw 0;return r.json()};
+  const total=(await get(u)).comments,list=document.getElementById("comment-list");
+  if(!total){const li=document.createElement("li");li.textContent="No comments yet. Be the first.";list.append(li);return}
+  const last=Math.ceil(total/50);let all=await get(u+"/comments?per_page=50&page="+last);
+  if(last>1&&all.length<50)all=(await get(u+"/comments?per_page=50&page="+(last-1))).concat(all);
+  for(const c of all.reverse()){
+    const li=document.createElement("li"),b=document.createElement("b"),t=document.createElement("time"),p=document.createElement("p");
+    b.textContent=c.user?c.user.login:"ghost";t.dateTime=c.created_at;
+    t.textContent=new Date(c.created_at).toLocaleDateString("en",{day:"numeric",month:"long",year:"numeric"});
+    p.textContent=c.body;li.append(b,t,p);list.append(li)}
+})().catch(()=>{});
 </script></body></html>

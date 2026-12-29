@@ -1,0 +1,35 @@
+name: Test Mac plugins
+on:
+  workflow_dispatch:
+  push:
+    branches: [mac]
+    paths: ['source/mac/test*', source/mac/verthost.cpp, source/mac/cap.mm, .github/workflows/mac-test.yml]
+permissions:
+  contents: write
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26-intel, macos-15-intel, macos-15, macos-26]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: finished plugins
+        run: |
+          mkdir -p /tmp/w/build/sampler /tmp/w/juce /tmp/out
+          git fetch -q --depth 1 origin mac-build-macos-26-intel && git show FETCH_HEAD:Nordlys-Mac-1.0.zip > /tmp/w/Nordlys-Mac-1.0.zip
+          unzip -qo source/nordlys-sampler-source.zip -d /tmp/w/build/sampler; unzip -qo source/juce-plugins-source.zip -d /tmp/w/juce
+          cp source/mac/verthost.cpp source/mac/cap.mm /tmp/w/juce/tests/; perl -pi -e 's{tests/verthost.cpp}{tests/verthost.cpp tests/cap.mm}' /tmp/w/juce/CMakeLists.txt
+      - name: test host
+        run: cd /tmp/w && export MACOSX_DEPLOYMENT_TARGET=10.15 && (cmake -S juce -B juce/b -DCMAKE_BUILD_TYPE=Release -DCMAKE_OSX_DEPLOYMENT_TARGET=10.15 && cmake --build juce/b -j4 --target verthost) > /tmp/out/host.log 2>&1
+      - name: test
+        if: ${{ !cancelled() }}
+        run: bash source/mac/test.sh /tmp/w /tmp/out 2>&1 | tee /tmp/out/test.log
+      - name: keep results
+        if: always()
+        run: |
+          cd /tmp/out && rm -rf .git && git init -q -b mac-test-${{ matrix.os }} && git add -A
+          git -c user.name=build -c user.email=build@localhost commit -qm "Mac test results"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" mac-test-${{ matrix.os }}

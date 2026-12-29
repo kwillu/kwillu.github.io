@@ -8,7 +8,7 @@ git init -q dpf; (cd dpf; git remote add origin https://github.com/DISTRHO/DPF.g
   grep -q setNameFieldStringValue distrho/extra/FileBrowserDialogImpl.cpp)
 BAD=0; A="-arch x86_64 -arch arm64 -mmacosx-version-min=10.15"
 for p in klang sampler; do mkdir -p build/$p; unzip -qo "$SRC/nordlys-$p-source.zip" -d build/$p; (cd build/$p; CFLAGS="$A" CXXFLAGS="$A -std=gnu++17 -Wno-misleading-indentation" LDFLAGS="$A" make -j4 PKG_CONFIG=/usr/bin/false CPU_I386_OR_X86_64= vst3) || BAD=1; done
-mkdir -p juce; unzip -qo "$SRC/juce-plugins-source.zip" -d juce; [ -f "$SRC/mac/verthost.cpp" ] && cp "$SRC/mac/verthost.cpp" juce/tests/
+mkdir -p juce; unzip -qo "$SRC/juce-plugins-source.zip" -d juce; [ -f "$SRC/mac/verthost.cpp" ] && cp "$SRC/mac/verthost.cpp" "$SRC/mac/cap.mm" juce/tests/ && perl -pi -e 's{tests/verthost.cpp}{tests/verthost.cpp tests/cap.mm}' juce/CMakeLists.txt
 cmake -S juce -B juce/b -DCMAKE_BUILD_TYPE=Release "-DCMAKE_OSX_ARCHITECTURES=arm64;x86_64" -DCMAKE_OSX_DEPLOYMENT_TARGET=10.15 > cmake.log 2>&1 || { tail -40 cmake.log; exit 1; }
 cmake --build juce/b -j4 --target NordlysFaser_VST3 NordlysEkko_VST3 verthost > juce.log 2>&1 || { grep -n -A5 'error' juce.log | head -60; tail -5 juce.log; BAD=1; }
 [ $BAD = 0 ] || exit 1

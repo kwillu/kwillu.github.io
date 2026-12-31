@@ -1,6 +1,7 @@
 # Source code
 
 - `nordlys-fm-source.zip`: Nordlys FM 1.4
+- `nordlys-polar-source.zip`: Nordlys Polar 1.1
 - `nordlys-sampler-source.zip`: Nordlys Sampler 1.5
 - `sampler-samples`: builds the sample pack for Nordlys Sampler
 - `nordlys-klang-source.zip`: Nordlys Klang 1.3

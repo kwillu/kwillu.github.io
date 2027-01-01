@@ -6,6 +6,7 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 |---|---|---|
 | Nordlys FM 1.4 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.4.zip) |
 | Nordlys Polar 1.1 | Two-layer analog style synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Polar-1.1.zip) |
+| Nordlys Stage 1.0 | Electric piano from 88 real recordings | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Stage-1.0.zip) |
 | Nordlys Sampler 1.5 | Sampler with Eminent 310 strings and bass, and recording | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-1.5.zip) |
 | Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
 | Nordlys Pads 1.0 | Drum machine with 16 pads | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Pads-1.0.zip) |

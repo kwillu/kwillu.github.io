@@ -2,6 +2,7 @@
 
 - `nordlys-fm-source.zip`: Nordlys FM 1.4
 - `nordlys-polar-source.zip`: Nordlys Polar 1.1
+- [Nordlys-Stage-Source-1.0.zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Stage-Source-1.0.zip): Nordlys Stage 1.0, with the recordings (18 MB, so it is on the release page)
 - `nordlys-sampler-source.zip`: Nordlys Sampler 1.5
 - `sampler-samples`: builds the sample pack for Nordlys Sampler
 - `nordlys-klang-source.zip`: Nordlys Klang 1.3

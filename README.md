@@ -8,6 +8,7 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 | Nordlys Polar 1.1 | Two-layer analog style synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Polar-1.1.zip) |
 | Nordlys Sampler 1.5 | Sampler with Eminent 310 strings and bass, and recording | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-1.5.zip) |
 | Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
+| Nordlys Pads 1.0 | Drum machine with 16 pads | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Pads-1.0.zip) |
 | Nordlys Drums 1.0 | Five drum machine styles | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Drums-1.0.zip) |
 | Northlight Strings | String ensemble | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Northlight-Strings-1.0.zip) |
 | Nordlys Faser 1.1 | Phaser | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Faser-1.1.zip) |

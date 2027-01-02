@@ -7,6 +7,7 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 | Nordlys FM 1.4 | Six-operator FM synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-FM-1.4.zip) |
 | Nordlys Polar 1.1 | Two-layer analog style synth | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Polar-1.1.zip) |
 | Nordlys Stage 1.0 | Electric piano from 88 real recordings | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Stage-1.0.zip) |
+| Nordlys Piano 1.2 | Soft grand piano, also as a standalone program | [VST3](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Piano-1.2.zip), [standalone](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Piano-Standalone-1.2.zip) |
 | Nordlys Sampler 1.5 | Sampler with Eminent 310 strings and bass, and recording | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Sampler-1.5.zip) |
 | Nordlys Klang 1.3 | Double reverb | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Klang-1.3.zip) |
 | Nordlys Pads 1.0 | Drum machine with 16 pads | [zip](https://github.com/kwillu/kwillu.github.io/releases/download/plugins/Nordlys-Pads-1.0.zip) |
@@ -26,6 +27,8 @@ Free VST3 synths, drums and effects for Windows (64-bit). **Listen and download:
 ## Install
 
 Unzip, copy the `.vst3` item to `C:\Program Files\Common Files\VST3`, and restart your host.
+
+**Piano recordings in Nordlys Piano:** [Salamander Grand Piano](https://archive.org/details/SalamanderGrandPianoV3) by Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), edited.
 
 ## Source and licence
 
